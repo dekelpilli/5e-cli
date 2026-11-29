@@ -1,7 +1,7 @@
 {
   "Quincy": [
     {
-      "name": "Antimagic Collar (L7)",
+      "name": "Antimagic Collar (L8)",
       "startingAffixes": [
         {
           "description": "-3 spell damage",
@@ -14,8 +14,8 @@
           "upgrade": "-1 and 6pts distributed/1"
         },
         {
-          "description": "+14 weapon damage",
-          "pointValue": "14",
+          "description": "+15 weapon damage",
+          "pointValue": "15",
           "upgrade": "+1/1"
         },
         {
@@ -122,7 +122,7 @@
   ],
   "Viktor": [
     {
-      "name": "Mjolnir (L5)",
+      "name": "Mjolnir (L6)",
       "startingAffixes": [
         {
           "description": "+2 bludgeoning damage",
@@ -148,6 +148,11 @@
           "description": "+1 weapon damage",
           "pointValue": "1",
           "upgrade": "+1/1"
+        },
+        {
+          "description": "+3 minion critical damage bonus",
+          "pointValue": "1",
+          "upgrade": "+2/1"
         }
       ],
       "thematicAffixes": [

@@ -1,6 +1,6 @@
 {
     "Victor": {
-        "name": "The Queen of Rot's Reign (L4)",
+        "name": "The Queen of Rot's Reign (L6)",
         "base": {
             "description": "you project a persistent zone 5' around you that causes 2 necrotic harm to foes",
             "upgrade": "+1"
@@ -12,6 +12,14 @@
             },
             {
                 "description": "+2 persuasion",
+                "upgrade": "+2"
+            },
+            {
+                "description": "your damaging attacks deal +1d4 necrotic damage",
+                "upgrade": "+2 die sizes"
+            },
+            {
+                "description": "+2 outgoing harm",
                 "upgrade": "+2"
             }
         ],
@@ -149,6 +157,53 @@
             {
                 "description": "8. +2 to the resistance bonus from absorption",
                 "upgrade": "+2"
+            }
+        ]
+    },
+    "Quincy": {
+        "name": "Siggusmondo's Dominance (L2)",
+        "base": {
+            "description": "on major success, target is frightened for 1 round",
+            "upgrade": "+2 damage vs frightened targets"
+        },
+        "further": [
+            {
+                "description": "+2 intimidation",
+                "upgrade": "+2"
+            }
+        ],
+        "upgrades": [
+            {
+                "description": "1. 1/LR, on major success, the target is dominated for 1 round",
+                "upgrade": "SR -> combat -> 2/combat -> at-will"
+            },
+            {
+                "description": "2. whenever an armour attack fails to hit you, the attacker suffers 5 piercing harm",
+                "upgrade": "+4"
+            },
+            {
+                "description": "3. +2 damage vs frightened targets",
+                "upgrade": "+2"
+            },
+            {
+                "description": "4. your hits splash 2 damage",
+                "upgrade": "+2"
+            },
+            {
+                "description": "5. once on each of your turns, your minion can use its reaction to make an attack",
+                "upgrade": "+3->2 minion damage"
+            },
+            {
+                "description": "6. +2 intimidation",
+                "upgrade": "+2"
+            },
+            {
+                "description": "7. +2 brawn",
+                "upgrade": "+2"
+            },
+            {
+                "description": "8. creatures frightened by you have -1 will against attacks that charm",
+                "upgrade": "-1"
             }
         ]
     }

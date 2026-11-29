@@ -1,15 +1,18 @@
 {
     "Quincy": [
         "Prowess",
-        "Staminaborn"
+        "Staminaborn",
+        "Critical Focus"
     ],
     "Viktor": [
         "Intellect",
-        "A Solution for Anything"
+        "A Solution for Anything",
+        "Skill Focus"
     ],
     "Arthur": [
         "Constitution",
-        "Stone Body"
+        "Stone Body",
+        "Golem Grip"
     ],
     "Nathaniel": [
         "Charm",
