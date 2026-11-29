@@ -110,7 +110,7 @@
         ]
     },
     "Nathaniel": {
-        "name": "The Primordial's Origin (L5)",
+        "name": "The Primordial's Origin (L6)",
         "base": {
             "description": "+2 non-physical absorption",
             "upgrade": "+1"
@@ -123,6 +123,10 @@
             {
                 "description": "as a reaction to taking physical damage, you can convert one physical type to force",
                 "upgrade": "+2 non-physical resistance"
+            },
+            {
+                "description": "+5' truesight",
+                "upgrade": "+5'"
             }
         ],
         "upgrades": [

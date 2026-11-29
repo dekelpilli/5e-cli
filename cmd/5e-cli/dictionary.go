@@ -103,7 +103,7 @@ var FLARE_CHANCES map[string]int = map[string]int{
 	"Quincy":    29, // +1%, rank 2 (+15%)
 	"Viktor":    14, // +1%, rank 2
 	"Arthur":    42, // +2%, rank 6 (+15%)
-	"Nathaniel": 27, // +8%, rank 4
+	"Nathaniel": 34, // +12%, rank 5
 }
 
 var INSIGHTS map[string]int = map[string]int{

@@ -1,7 +1,7 @@
 {
   "Quincy": [
     {
-      "name": "Antimagic Collar (L8)",
+      "name": "Antimagic Collar (L9)",
       "startingAffixes": [
         {
           "description": "-3 spell damage",
@@ -14,8 +14,8 @@
           "upgrade": "-1 and 6pts distributed/1"
         },
         {
-          "description": "+15 weapon damage",
-          "pointValue": "15",
+          "description": "+16 weapon damage",
+          "pointValue": "16",
           "upgrade": "+1/1"
         },
         {
@@ -29,9 +29,14 @@
           "upgrade": "+1/4"
         },
         {
-          "description": "+1 will",
-          "pointValue": "4",
+          "description": "+2 will",
+          "pointValue": "8",
           "upgrade": "+1/4"
+        },
+        {
+          "description": "-1 spell critical success range and 5pts distributed",
+          "pointValue": "1",
+          "upgrade": "-1 and 5pts distributed/1"
         }
       ],
       "thematicAffixes": [
@@ -68,52 +73,52 @@
       ]
     },
     {
-      "name": "Prime Supremacy",
+      "name": "Lunar Orb (L1)",
       "startingAffixes": [
         {
-          "description": "your minions inflict sluggish for 1 round on hit",
+          "description": "your ranged attacks are converted to line areas with length equal to the original range",
           "pointValue": "3",
-          "upgrade": "+1 minion AB/4"
+          "upgrade": "+2->1 line area damage/1"
         },
         {
-          "description": "+2 weapon damage while you have an active minion",
+          "description": "+1 cold damage",
           "pointValue": "1",
           "upgrade": "+1/1"
         },
         {
-          "description": "whenever your minions hit, you recover 1 exertion",
-          "pointValue": "2",
-          "upgrade": "+1/2"
+          "description": "+1 area damage",
+          "pointValue": "1",
+          "upgrade": "+1/1"
         }
       ],
       "thematicAffixes": [
         {
-          "description": "1. whenever your minions hit, the target makes a save, becoming debilitated for 1 round on a fail",
-          "pointValue": "4",
-          "upgrade": "creatures have -1 to their saves vs the debilitated condition from your minions/3"
+          "description": "1. on area hit, shed 5' of bright light for 1 round",
+          "pointValue": "1",
+          "upgrade": "+5'/3"
         },
         {
-          "description": "2. +5' to your area sizes",
+          "description": "2. at the start of each of your turns, your persistent areas push adjacent creatures 5' into them",
           "pointValue": "3",
           "upgrade": "+5'/3"
         },
         {
-          "description": "3. on turn start, if you've made 2+ weapon attacks since the start of your last turn, recover 1 exertion",
+          "description": "3. on area hit, recover 1 spell slot level",
+          "pointValue": "3",
+          "upgrade": "+1/3"
+        },
+        {
+          "description": "4. +2 outgoing harm with persistent zones",
           "pointValue": "1",
           "upgrade": "+1/1"
         },
         {
-          "description": "4. +1 weapon damage",
-          "pointValue": "1",
-          "upgrade": "+1/1"
+          "description": "5. at the start of each of your turns while you have a persistent zone active, recover 1 spell slot level",
+          "pointValue": "3",
+          "upgrade": "+1/3"
         },
         {
-          "description": "5. +3 minion damage vs sluggish targets",
-          "pointValue": "1",
-          "upgrade": "+2/1"
-        },
-        {
-          "description": "6. +5' speed while you have an active minion",
+          "description": "6. +5' maximum teleport distance",
           "pointValue": "1",
           "upgrade": "+5'/1"
         }
@@ -303,11 +308,63 @@
           "upgrade": "+1/1"
         }
       ]
+    },
+    {
+      "name": "Crusader's Will (L1)",
+      "startingAffixes": [
+        {
+          "description": "+1 maximum exertion",
+          "pointValue": "3",
+          "upgrade": "+1/3"
+        },
+        {
+          "description": "+1 to your lowest ability score",
+          "pointValue": "1",
+          "upgrade": "+1/1"
+        },
+        {
+          "description": "if you succeeded on a passive save during your last turn, +3 weapon damage",
+          "pointValue": "1",
+          "upgrade": "+2/1"
+        }
+      ],
+      "thematicAffixes": [
+        {
+          "description": "1. +1 critical success range",
+          "pointValue": "4",
+          "upgrade": "+1/4"
+        },
+        {
+          "description": "2. +1 weapon damage",
+          "pointValue": "1",
+          "upgrade": "+1/1"
+        },
+        {
+          "description": "3. whenever you succeed on a passive save, recover 1 exertion",
+          "pointValue": "1",
+          "upgrade": "+1/1"
+        },
+        {
+          "description": "4. while you have no negative ability modifiers, +1 maximum exertion",
+          "pointValue": "3",
+          "upgrade": "+1/3"
+        },
+        {
+          "description": "5. +1 weapon damage while holding a flail weapon",
+          "pointValue": "1",
+          "upgrade": "+1/1"
+        },
+        {
+          "description": "6. +1 to passive saves",
+          "pointValue": "4",
+          "upgrade": "+1/4"
+        }
+      ]
     }
   ],
   "Nathaniel": [
     {
-      "name": "Noble Ancestry (L2)",
+      "name": "Noble Ancestry (L3)",
       "startingAffixes": [
         {
           "description": "when recognised, you can be seated at any eating establishment, get a room in any inn, be let into any court or other structure where laws are decided or nobility rules, and be invited to any private function; +5 persuasion in any of these situations",
@@ -321,7 +378,7 @@
         },
         {
           "description": "+1 to Charisma checks",
-          "pointValue": "3",
+          "pointValue": "3 + 1/3",
           "upgrade": "+1/3"
         }
       ],

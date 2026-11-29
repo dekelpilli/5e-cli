@@ -57,11 +57,6 @@
   ],
   "Nathaniel": [
     {
-      "description": "your expertise die from Townie increases by 2 sizes",
-      "pointValue": "1",
-      "upgrade": "+1/1"
-    },
-    {
       "description": "your Slashing Flourish's bonus damage is increased by 2",
       "pointValue": "2",
       "upgrade": "+1/1"

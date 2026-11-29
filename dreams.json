@@ -25,15 +25,20 @@
       "upgrade": "+2/1"
     }
   ],
-  "Nathaniel (Inspiring Leader)": [
+  "Nathaniel (Inspiring Leader + Jack of all Trades bard feature)": [
     {
-      "description": "goods you purchase in cities you have a positive reputation in cost -7 gold",
-      "pointValue": "7",
+      "description": "goods you purchase in cities you have a positive reputation in cost -12 gold",
+      "pointValue": "12",
       "upgrade": "+1/1"
     },
     {
       "description": "enchanted items your party sell in cities you have a positive reputation in sell for +11 gold",
       "pointValue": "11",
+      "upgrade": "+1/1"
+    },
+    {
+      "description": "your expertise die from Townie increases by 10 sizes",
+      "pointValue": "9",
       "upgrade": "+1/1"
     }
   ]
