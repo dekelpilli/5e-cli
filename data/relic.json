@@ -1,57 +1,5 @@
 [
     {
-        "name": "Quickstep Socks",
-        "startingAffixes": [
-            {
-                "description": "on melee attack, gain +5' speed for 1 round",
-                "pointValue": "2",
-                "upgrade": "+5'/1"
-            },
-            {
-                "description": "on melee attack, gain +1 reflex for 1 round",
-                "pointValue": "4",
-                "upgrade": "+1/4"
-            },
-            {
-                "description": "-5' speed",
-                "pointValue": "-2",
-                "upgrade": "-5' and 3pts distributed/1"
-            }
-        ],
-        "thematicAffixes": [
-            {
-                "description": "1. +3 melee damage vs bosses",
-                "pointValue": "1",
-                "upgrade": "+4/1"
-            },
-            {
-                "description": "2. +1 melee damage",
-                "pointValue": "1",
-                "upgrade": "+1/1"
-            },
-            {
-                "description": "3. on melee attack, if you have 20+ Dexterity, gain +1 reflex for 1 round",
-                "pointValue": "4",
-                "upgrade": "+1/4"
-            },
-            {
-                "description": "4. on melee attack, -1 incoming harm for 1 round",
-                "pointValue": "1",
-                "upgrade": "+1/1"
-            },
-            {
-                "description": "5. 1/SR, on melee hit, heal 5 HP",
-                "pointValue": "1",
-                "upgrade": "+5/1"
-            },
-            {
-                "description": "6. +1 melee damage if you have made a melee attack since the start of your last turn",
-                "pointValue": "1",
-                "upgrade": "+1/1"
-            }
-        ]
-    },
-    {
         "name": "Lost Soul",
         "startingAffixes": [
             {
@@ -1452,58 +1400,6 @@
                 "description": "6. +1 spell damage vs the foe within 60' of you with the highest total defences",
                 "pointValue": "1",
                 "upgrade": "+1/1"
-            }
-        ]
-    },
-    {
-        "name": "The Artificer",
-        "startingAffixes": [
-            {
-                "description": "whenever you make a loot roll, it has a 20% chance to increase 1 colour tier",
-                "pointValue": "3",
-                "upgrade": "+10%/1"
-            },
-            {
-                "description": "you may adjust your loot roll results by 1",
-                "pointValue": "1",
-                "upgrade": "+1/1"
-            },
-            {
-                "description": "whenever you make a colour-upgraded loot roll, you have a 20% chance to find an additional loot roll (does not chain)",
-                "pointValue": "1",
-                "upgrade": "+10%/1"
-            }
-        ],
-        "thematicAffixes": [
-            {
-                "description": "1. +1 resistance vs armour attacks for each enchanted item you have equipped",
-                "pointValue": "4",
-                "upgrade": "+1/4"
-            },
-            {
-                "description": "2. +1 weapon damage for each enchanted item you have equipped",
-                "pointValue": "4",
-                "upgrade": "+1/4"
-            },
-            {
-                "description": "3. you may adjust your loot roll results by 3 if it would change the result to a colour upgrade",
-                "pointValue": "1",
-                "upgrade": "+2/1"
-            },
-            {
-                "description": "4. you may adjust your loot roll results by 6 if it would change the result to a 100",
-                "pointValue": "1",
-                "upgrade": "+6/1"
-            },
-            {
-                "description": "5. +1 weapon damage",
-                "pointValue": "1",
-                "upgrade": "+1/1"
-            },
-            {
-                "description": "6. you may adjust your loot roll results by 3 if it would change the result to an enchanted item",
-                "pointValue": "1",
-                "upgrade": "+2/1"
             }
         ]
     },
@@ -4276,59 +4172,6 @@
             },
             {
                 "description": "6. +1d4 necrotic damage to your spells",
-                "pointValue": "4",
-                "upgrade": "+1/4"
-            }
-        ]
-    },
-    {
-        "name": "Crusader's Will",
-        "startingAffixes": [
-            {
-                "description": "+1 maximum exertion",
-                "pointValue": "3",
-                "upgrade": "+1/3"
-            },
-            {
-                "description": "+1 to your lowest ability score",
-                "pointValue": "1",
-                "upgrade": "+1/1"
-            },
-            {
-                "description": "if you succeeded on a passive save during your last turn, +3 weapon damage",
-                "pointValue": "1",
-                "upgrade": "+2/1"
-            }
-            
-        ],
-        "thematicAffixes": [
-            {
-                "description": "1. +1 critical success range",
-                "pointValue": "4",
-                "upgrade": "+1/4"
-            },
-            {
-                "description": "2. +1 weapon damage",
-                "pointValue": "1",
-                "upgrade": "+1/1"
-            },
-            {
-                "description": "3. whenever you succeed on a passive save, recover 1 exertion",
-                "pointValue": "1",
-                "upgrade": "+1/1"
-            },
-            {
-                "description": "4. while you have no negative ability modifiers, +1 maximum exertion",
-                "pointValue": "3",
-                "upgrade": "+1/3"
-            },
-            {
-                "description": "5. +1 weapon damage while holding a flail weapon",
-                "pointValue": "1",
-                "upgrade": "+1/1"
-            },
-            {
-                "description": "6. +1 to passive saves",
                 "pointValue": "4",
                 "upgrade": "+1/4"
             }
