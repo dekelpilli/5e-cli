@@ -1,8 +1,8 @@
 {
   "Quincy": [
     {
-      "description": "1/combat, when you construct a scaffold, you can use a hit die at half effectiveness",
-      "pointValue": "2",
+      "description": "whenever you construct a scaffold, you can use a hit die at half effectiveness",
+      "pointValue": "3",
       "upgrade": "+1 healing/1"
     },
     {
@@ -36,6 +36,21 @@
       "description": "your Monstrous Minion always has the Fine Stitchwork graft at no cost",
       "pointValue": "3",
       "upgrade": "+2->1 magiscience for Fine Stitchwork/1"
+    },
+    {
+      "description": "whenever you roll a 4+ on a fizzle die, your minion's next attack deals +6 damage",
+      "pointValue": "1",
+      "upgrade": "+5/1"
+    },
+    {
+      "description": "whenever you roll a 4+ on a fizzle die, you may choose for the spell's target to be cured of all conditions and the spell gains +2 outgoing healing",
+      "pointValue": "1",
+      "upgrade": "+5/1"
+    },
+    {
+      "description": "whenever you roll a 4+ on a fizzle die, you gain +5 outgoing harm for 1 round",
+      "pointValue": "1",
+      "upgrade": "+5/1"
     }
   ],
   "Arthur": [
@@ -70,6 +85,36 @@
       "description": "your Defensive Flourish's armour bonus now lasts until you are targeted by an armour attack, or the end of combat",
       "pointValue": "2",
       "upgrade": "+1 to Defensive Flourish's armour bonus/4"
+    },
+    {
+      "description": "your Inspiring Leader resistance aura also grants +1 resistance vs will attacks",
+      "pointValue": "1",
+      "upgrade": "+1/1"
+    },
+    {
+      "description": "whenever a creature hits with an attack triggered by your Inspiring Leader, it can immediately use a hit die at half effectiveness",
+      "pointValue": "3",
+      "upgrade": "+1 healing/1"
+    },
+    {
+      "description": "whenever a creature scores a major hit with an attack triggered by your Inspiring Leader, the target becomes brittle for 1 round",
+      "pointValue": "1",
+      "upgrade": "attacks triggered by your Inspiring Leader deal +3->2 damage vs brittle targets/1"
+    },
+    {
+      "description": "your Jack of all Trades bonus also reduces intercepted damage you take",
+      "pointValue": "1",
+      "upgrade": "-1 intercepted damage taken/1"
+    },
+    {
+      "description": "your Jack of all Trades bonus also benefits checks you have an expertise die in. If you would have an expertise die in a non-proficient skill, it applies twice.",
+      "pointValue": "3",
+      "upgrade": "+1 to your expertise die results/1"
+    },
+    {
+      "description": "your Jack of all Trades bonus increases by 1",
+      "pointValue": "4",
+      "upgrade": "+1/4"
     }
   ]
 }
