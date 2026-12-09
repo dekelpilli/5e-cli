@@ -25,7 +25,7 @@
       "upgrade": "+2/1"
     }
   ],
-  "Nathaniel (Jack of all Trades bard feature)": [
+  "Nathaniel ()": [
     {
       "description": "goods you purchase in cities you have a positive reputation in cost -12 gold",
       "pointValue": "12",
@@ -40,6 +40,11 @@
       "description": "your expertise die from Townie increases by 10 sizes",
       "pointValue": "9",
       "upgrade": "+1/1"
+    },
+    {
+      "description": "your Defensive Flourish's armour bonus now lasts until you are targeted by an armour attack, or the end of combat; +2 to Defensive Flourish's armour bonus",
+      "pointValue": "10",
+      "upgrade": "+1 to Defensive Flourish's armour bonus/4"
     }
   ]
 }

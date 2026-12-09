@@ -150,8 +150,8 @@ Nathaniel - Medium Armour Master, Inspiring Leader
 
 ## Socials
 FULL PARTY
-Group Persuasion - 4 (need recalc from bentley + jonathon)
-Group Deception - 3 (need recalc from jonathon)
+Group Persuasion - 8
+Group Deception - 6
 
 DEKEL JONATHON SK
 Group Persuasion - 6 (need recalc from jonathon)

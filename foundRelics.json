@@ -194,7 +194,7 @@
       ]
     },
     {
-      "name": "Icefang Orbit (L2)",
+      "name": "Icefang Orbit (L4)",
       "startingAffixes": [
         {
           "description": "whenever ongoing harm is inflicted on you, make a save. On a fail, you are slowed until the ongoing harm ends",
@@ -212,9 +212,14 @@
           "upgrade": "+1/2"
         },
         {
-          "description": "on killing blow vs creatures suffering ongoing poison harm, gain 5gp",
-          "pointValue": "1",
+          "description": "on killing blow vs creatures suffering ongoing poison harm, gain 10gp",
+          "pointValue": "2",
           "upgrade": "+5/1"
+        },
+        {
+          "description": "+1 minion crit range",
+          "pointValue": "3",
+          "upgrade": "+1/3"
         }
       ],
       "thematicAffixes": [

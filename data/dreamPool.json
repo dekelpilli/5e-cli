@@ -82,11 +82,6 @@
       "upgrade": "+2/1"
     },
     {
-      "description": "your Defensive Flourish's armour bonus now lasts until you are targeted by an armour attack, or the end of combat",
-      "pointValue": "2",
-      "upgrade": "+1 to Defensive Flourish's armour bonus/4"
-    },
-    {
       "description": "your Inspiring Leader resistance aura also grants +1 resistance vs will attacks",
       "pointValue": "1",
       "upgrade": "+1/1"
