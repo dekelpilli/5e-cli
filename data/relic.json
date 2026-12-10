@@ -624,58 +624,6 @@
         ]
     },
     {
-        "name": "Cloak of the Tranquil Mind",
-        "startingAffixes": [
-            {
-                "description": "when hit, attacker and all foes adjacent to them become sluggish for 1 round",
-                "pointValue": "2",
-                "upgrade": "+1 resistance/2"
-            },
-            {
-                "description": "your non-damaging maneuvers cost 1 less exertion",
-                "pointValue": "3",
-                "upgrade": "+1/3"
-            },
-            {
-                "description": "adjacent foes deal -1 damage",
-                "pointValue": "2",
-                "upgrade": "-1/2"
-            }
-        ],
-        "thematicAffixes": [
-            {
-                "description": "1. +2 poison resistance",
-                "pointValue": "1",
-                "upgrade": "+1/1"
-            },
-            {
-                "description": "2. adjacent foes have -3 critical damage bonus",
-                "pointValue": "1",
-                "upgrade": "-2/1"
-            },
-            {
-                "description": "3. +5' speed",
-                "pointValue": "2",
-                "upgrade": "+5'/2"
-            },
-            {
-                "description": "4. +2 resistance vs beasts",
-                "pointValue": "1",
-                "upgrade": "+1/1"
-            },
-            {
-                "description": "5. whenever you would become sluggish, make a save, ignoring the condition on a pass",
-                "pointValue": "1",
-                "upgrade": "+1 to saves vs the sluggish condition/3"
-            },
-            {
-                "description": "6. +2 necrotic resistance",
-                "pointValue": "1",
-                "upgrade": "+1/1"
-            }
-        ]
-    },
-    {
         "name": "Crypt Horror's Flesh",
         "startingAffixes": [
             {
@@ -1140,58 +1088,6 @@
                 "description": "6. on ranged hit, target's range is halved for 1 round",
                 "pointValue": "3",
                 "upgrade": "on ranged hit, target gets -1 ranged damage for 1 round/1"
-            }
-        ]
-    },
-    {
-        "name": "Scion of Caustic Winds",
-        "startingAffixes": [
-            {
-                "description": "all necrotic damage you deal is converted to acid",
-                "pointValue": "1",
-                "upgrade": "+1 acid damage/1"
-            },
-            {
-                "description": "+1 poison damage",
-                "pointValue": "1",
-                "upgrade": "+1/1"
-            },
-            {
-                "description": "+4 maximum HP",
-                "pointValue": "1",
-                "upgrade": "+4/1"
-            }
-        ],
-        "thematicAffixes": [
-            {
-                "description": "1. +1 cold damage",
-                "pointValue": "1",
-                "upgrade": "+1/1"
-            },
-            {
-                "description": "2. +1 acid damage",
-                "pointValue": "1",
-                "upgrade": "+1/1"
-            },
-            {
-                "description": "3. +1 outgoing cold harm",
-                "pointValue": "1",
-                "upgrade": "+1/1"
-            },
-            {
-                "description": "4. +1 poison damage",
-                "pointValue": "1",
-                "upgrade": "+1/1"
-            },
-            {
-                "description": "5. +1 spell damage",
-                "pointValue": "1",
-                "upgrade": "+1/1"
-            },
-            {
-                "description": "6. 1/SR, on hit, heal 5 HP",
-                "pointValue": "1",
-                "upgrade": "+5/1"
             }
         ]
     },
