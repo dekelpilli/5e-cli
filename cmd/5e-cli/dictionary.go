@@ -107,7 +107,7 @@ var FLARE_CHANCES map[string]int = map[string]int{
 }
 
 var INSIGHTS map[string]int = map[string]int{
-	"Quincy":    6,
+	"Quincy":    8,
 	"Viktor":    1,
 	"Arthur":    3,
 	"Nathaniel": 2,

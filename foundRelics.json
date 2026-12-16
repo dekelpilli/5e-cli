@@ -127,11 +127,11 @@
   ],
   "Viktor": [
     {
-      "name": "Mjolnir (L6)",
+      "name": "Mjolnir (L7)",
       "startingAffixes": [
         {
-          "description": "+2 bludgeoning damage",
-          "pointValue": "2",
+          "description": "+3 bludgeoning damage",
+          "pointValue": "3",
           "upgrade": "+1/1"
         },
         {
@@ -421,54 +421,54 @@
       ]
     },
     {
-      "name": "The Squire (L2)",
+      "name": "Pit Grit (L2)",
       "startingAffixes": [
         {
-          "description": "+3 physical resistance",
-          "pointValue": "3",
-          "upgrade": "+1/1"
+          "description": "-2 weapon damage",
+          "pointValue": "-2",
+          "upgrade": "-1 and 2pts distributed/1"
         },
         {
-          "description": "attack advantage granted by your main hand weapon traits instead grants +6 AB",
-          "pointValue": "2",
-          "upgrade": "+1/1"
+          "description": "on weapon hit, target is taunted for 1 round; +2 resistance vs taunted creatures",
+          "pointValue": "5",
+          "upgrade": "+1 resistance vs taunted creatures/1"
         },
         {
-          "description": "your weapon proficiency is increased by 1 step",
-          "pointValue": "3",
-          "upgrade": "+1/3"
+          "description": "while your exertion is below half, +2 weapon damage",
+          "pointValue": "1",
+          "upgrade": "+1/1"
         }
       ],
       "thematicAffixes": [
         {
-          "description": "1. your weapons with the reach trait have +5' reach",
-          "pointValue": "3",
-          "upgrade": "+5'/3"
+          "description": "1. the first time between rests that you would drop to 0 HP during your turn, instead remain at 1 HP",
+          "pointValue": "4",
+          "upgrade": "+1 time/4"
         },
         {
-          "description": "2. your weapons with the non-lethal trait have +1 base damage die size",
+          "description": "2. whenever you cheat death, gain 6 temporary HP",
+          "pointValue": "1",
+          "upgrade": "+6/1"
+        },
+        {
+          "description": "3. while your exertion is below half, you gain +2 resistance during your turn",
           "pointValue": "1",
           "upgrade": "+1/1"
         },
         {
-          "description": "3. +1 weapon armour",
-          "pointValue": "4",
-          "upgrade": "+1/4"
+          "description": "4. whenever you spend exertion while your exertion is below half, a creature of your choice within 60' suffers 3 bludgeoning harm",
+          "pointValue": "1",
+          "upgrade": "+2/1"
         },
         {
-          "description": "4. +1 reflex",
-          "pointValue": "4",
-          "upgrade": "+1/4"
+          "description": "5. whenever you spend exertion while your exertion is below half, all foes within 60' of you suffer 2 bludgeoning harm",
+          "pointValue": "2",
+          "upgrade": "+1/1"
         },
         {
-          "description": "5. creatures restrained by your weapons with the restraining trait also have -1 resistance",
-          "pointValue": "4",
-          "upgrade": "+1/4"
-        },
-        {
-          "description": "6. your weapons with the returning trait have +1 AB with the repeated attack",
-          "pointValue": "4",
-          "upgrade": "+1/4"
+          "description": "6. whenever you spend exertion while your exertion is below half, recover 3 HP",
+          "pointValue": "1",
+          "upgrade": "+2/1"
         }
       ]
     }

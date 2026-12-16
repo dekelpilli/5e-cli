@@ -3809,59 +3809,6 @@
         ]
     },
     {
-        "name": "Pit Grit",
-        "startingAffixes": [
-            {
-                "description": "-2 weapon damage",
-                "pointValue": "-2",
-                "upgrade": "-1 and 2pts distributed/1"
-            },
-            {
-                "description": "on weapon hit, target is taunted for 1 round",
-                "pointValue": "4",
-                "upgrade": "+1 resistance vs taunted creatures/1"
-            },
-            {
-                "description": "while your exertion is below half, +2 weapon damage",
-                "pointValue": "1",
-                "upgrade": "+1/1"
-            }
-            
-        ],
-        "thematicAffixes": [
-            {
-                "description": "1. the first time between rests that you would drop to 0 HP during your turn, instead remain at 1 HP",
-                "pointValue": "4",
-                "upgrade": "+1 time/4"
-            },
-            {
-                "description": "2. whenever you cheat death, gain 6 temporary HP",
-                "pointValue": "1",
-                "upgrade": "+6/1"
-            },
-            {
-                "description": "3. while your exertion is below half, you gain +2 resistance during your turn",
-                "pointValue": "1",
-                "upgrade": "+1/1"
-            },
-            {
-                "description": "4. whenever you spend exertion while your exertion is below half, a creature of your choice within 60' suffers 3 bludgeoning harm",
-                "pointValue": "1",
-                "upgrade": "+2/1"
-            },
-            {
-                "description": "5. whenever you spend exertion while your exertion is below half, all foes within 60' of you suffer 2 bludgeoning harm",
-                "pointValue": "2",
-                "upgrade": "+1/1"
-            },
-            {
-                "description": "6. whenever you spend exertion while your exertion is below half, recover 3 HP",
-                "pointValue": "1",
-                "upgrade": "+2/1"
-            }
-        ]
-    },
-    {
         "name": "Whirling Blades",
         "startingAffixes": [
             {
